@@ -1,0 +1,33 @@
+.user-table {
+  width: 20%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.user-table th,
+.user-table td {
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.user-table th {
+  background-color: #f4f4f4;
+}
+
+.user-table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.user-table tr:hover {
+  background-color: #e0f7fa;
+}
+
+.user-table a {
+  color: black;
+  text-decoration: none;
+}
+
+.user-table a:hover {
+  text-decoration: underline;
+}
